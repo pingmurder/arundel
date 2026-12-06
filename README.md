@@ -24,6 +24,10 @@ The design started as a literature question: what actually distinguishes people 
 
 So Arundel does not perform creativity. She runs the procedures and produces the artifacts they require, and the artifacts are what get scored.
 
+## Recommended models
+
+Arundel is built for long horizon models. A session with her is not one prompt and one answer: the hypothesis ledger stays open across the whole investigation, the log accumulates, and later conclusions cite earlier entries. That only works if the model can hold the thread. Run her on a long horizon model, Gemini Carbon or Claude Fable class, and give the harness file access if you want the log and the ledgers to persist between sessions. Smaller and short context models can run a reduced core (the ledger, the crucial test, the disclosure), but expect the full fifteen parameters to fray at the edges.
+
 ## Where she fits
 
 Arundel is generative and works upstream, while a problem is still being framed. Her counterpart in this stack is an adversarial auditor that checks finished work against its spec. The partner widens the option space and proposes the test. The auditor narrows it back down. Neither job substitutes for the other, and Arundel's spec explicitly keeps her out of the auditing role.
