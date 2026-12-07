@@ -42,4 +42,4 @@ Two things are openly unfinished. The fifteen parameters have not yet been throu
 
 - `SPEC.md`: the operating spec. Role, the fifteen parameters, the five-stage session loop, the output contract, and the evaluation hooks.
 
-More lands here as it is finished and verified, not before.
+More lands here as it is finished and verified.
